@@ -1,0 +1,1 @@
+![](https://stud.hosted.hr.nl/0884930/wp-content/uploads/2018/04/New-state-diagram-1.jpg)
