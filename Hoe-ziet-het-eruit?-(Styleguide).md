@@ -11,6 +11,7 @@ Er wordt informeel en op een speelse manier naar de klant gecommuniceerd, zoals:
 Er zijn twee tegenovergestelde kleuren/hues gebruikt, geel en paars, dit heet complementary. Van beide kleuren zijn er een tint en een shade genomen, een licht en een donkere kleur paars en geel. 
 De lichte kleur geel is op de voorpagina goed te zien als blokje om alle workshops. De donkere kleur geel is voor wanneer je over een link/knop heen hovert, het donkerpaars verandert in donkergeel, en voor de tekst op de informatiepagina van de workshops. Lichtpaars is de achtergrond voor alle pagina’s. Donkerpaars is voor alle tekst en titels behalve de informatietekst van de workshops.
 Deze kleuren zijn gekozen omdat dit de kleuren van de winkel zijn. Als je naar de website van de winkel gaat zie je deze kleuren ook terug komen en vooral in het logo is dat goed te zien.
+
 ![](https://stud.hosted.hr.nl/0884930/wp-content/uploads/2018/05/kleurenschema.png)
 ### Tone of Voice
 De doelgroep is oudere dames van tussen de 50 en 90 jaar. Liever wordt er bij deze doelgroep formeel u gebruikt, maar het is ook een speelse en gezellige winkel en website, dus er worden ook wel grapjes gemaakt. Zoals eerder al het voorbeeld werd gegeven: ‘Ik hoop dat er bij u geen steekje los zit! Vandaag gaan we borduren.’
