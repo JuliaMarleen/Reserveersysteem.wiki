@@ -8,5 +8,5 @@ De hoofdpagina. Je kan hier op de workshops klikken om bij hun informatiepagina 
 ![](https://stud.hosted.hr.nl/0884930/wp-content/uploads/2018/05/Lelijke-wireframe2.png)
 DE informatiepagina. Hier staat alle info over de workshop die je aangeklikt hebt. Je kunt hier klikken op inschrijven om je in te schrijven voor de workshop. Je kunt op 'uitloggen'-knop klikken om uit te loggen en op de 'Hoofdpagina'-knop om terug te gaan naar de hoofdpagina.
 ## Mijn workshops
-![](https://stud.hosted.hr.nl/0884930/wp-content/uploads/2018/05/Lelijke-wireframe3.png)
+![](https://stud.hosted.hr.nl/0884930/wp-content/uploads/2018/05/Lelijke-wireframe3-1.png)
 De 'Mijn Workshops'-pagina. Hier komen de workshops te staan waar je voor ingeschreven bent. Je kan uitschrijven door op de verwijderen knop te klikken. Het blokje verdwijnt dan vanzelf. Ook vanuit hier kan je uitloggen door op de 'uitloggen'-knop te klikken en terug naar de hoofdpagina door op de 'Hoofdpagina'-knop te klikken.
