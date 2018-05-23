@@ -7,9 +7,6 @@ ________________________________________________________________________________
 _________________________________________________________________________________________
 De hoofdpagina. Je kan hier op de workshops klikken om bij hun informatiepagina te komen. Ook kan je op uitloggen klikken om uit te loggen en op de 'Mijn Workshops'-knop om bij de pagina te komen waarop wordt weergegeven bij welke workshops je bent ingeschreven.
 ## Informatie over een workshop
-
-***
-
 _________________________________________________________________________________________
 ![](https://stud.hosted.hr.nl/0884930/wp-content/uploads/2018/05/Lelijke-wireframe2.png)
 _________________________________________________________________________________________
