@@ -17,4 +17,4 @@ De informatiepagina. Hier staat alle info over de workshop die je aangeklikt heb
 
 ## Mijn Workshops
 ![](https://stud.hosted.hr.nl/0884930/wp-content/uploads/2018/05/Lelijke-wireframe-tablet5.png)
-De 'Mijn Workshops'-pagina. Hier komen de workshops(4) te staan waar je voor ingeschreven bent. Je kan uitschrijven door op de 'verwijderen'-knop(5) te klikken. Het blokje(4) verdwijnt dan vanzelf. Ook vanuit hier kan je uitloggen door op de 'uitloggen'-knop(2) te klikken en terug naar de hoofdpagina door op de 'Hoofdpagina'-knop(1) te klikken. Ook hier komt de titel van de pagina(3) bovenaan en wordt waarschijnlijk 'Mijn Workshops'.
+De 'Mijn Workshops'-pagina. Hier komen de workshops(4) te staan waar je voor ingeschreven bent. Je kan uitschrijven door op de 'verwijderen'-knop(5) te klikken. Het blokje(4) verdwijnt dan vanzelf. Ook vanuit hier kan je uitloggen door op de 'uitloggen'-knop(2) te klikken en terug naar de hoofdpagina door op de 'Hoofdpagina'-knop(3) te klikken. Ook hier komt de titel van de pagina(1) bovenaan en wordt waarschijnlijk 'Mijn Workshops'.
