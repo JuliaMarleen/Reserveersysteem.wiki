@@ -9,7 +9,7 @@ Aanmeldpagina. Hier kan je een nieuwe gebruikersnaam(2) en wachtwoord(3) aanmake
 
 ## Workshops
 ![](https://stud.hosted.hr.nl/0884930/wp-content/uploads/2018/05/Lelijke-wireframe-tablet3.png)
-De hoofdpagina. Je kan hier op de workshops klikken(4) om bij hun informatiepagina te komen. Ook kan je op uitloggen klikken(2) om uit te loggen en op de 'Mijn Workshops'-knop(3) om bij de pagina te komen waarop wordt weergegeven bij welke workshops je bent ingeschreven. De titel van de pagina(1) komt bovenaan en wordt waarschijnlijk 'Workshops'.
+De hoofdpagina. Je kan hier op de workshops klikken(4) om bij hun informatiepagina te komen. Ook kan je op uitloggen klikken(3) om uit te loggen en op de 'Mijn Workshops'-knop(2) om bij de pagina te komen waarop wordt weergegeven bij welke workshops je bent ingeschreven. De titel van de pagina(1) komt bovenaan en wordt waarschijnlijk 'Workshops'.
 
 ## Informatie over een workshop
 ![](https://stud.hosted.hr.nl/0884930/wp-content/uploads/2018/05/Lelijke-wireframe-tablet4.png)
