@@ -1,10 +1,12 @@
 # WIREFRAME LAPTOP
 ## Inlogscherm
 ![](https://stud.hosted.hr.nl/0884930/wp-content/uploads/2018/05/Lelijke-wireframe4-1.png)
-Inlogpagina. <br> 
-Hier moet je je naam(2) en wachtwoord(3) kunnen invoeren en daarmee kunnen inloggen als je op het knopje inloggen(4) klikt. <br>
-De titel(1) wordt waarschijnlijk 'Inloggen'. <br>
-Wanneer je nog geen account hebt, kun je klikken op het knopje aanmelden(5).<br>
+**Inlogpagina** <br> 
+1. Titel van de pagina <br>
+2. Gebruikersnaam invullen <br>
+3. Wachtwoord invullen <br>
+4. Inlog knop, waar je drukt nadat je je gebruikersnaam en wachtwoord hebt ingevuld. Hierna word je doorverwezen naar de pagina met alle workshops. <br>
+5. Wanneer je nog geen account hebt, kun je op de aanmeld knop klikken en deze stuurt je door naar een pagina om een account aan te maken.<br>
 
 ## Aanmeldscherm
 ![](https://stud.hosted.hr.nl/0884930/wp-content/uploads/2018/05/Lelijke-wireframe5.png)
